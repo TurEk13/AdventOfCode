@@ -17,7 +17,7 @@ public partial class OknoGlowne : Form
     {
         InitializeComponent();
 
-        RokComboBox.Items.AddRange(["2015", "2016", "2017", "2024", "2025"]);
+        RokComboBox.Items.AddRange(["2015", "2016", "2017", "2024", "2025", "2026"]);
         DzienComboBox.Items.AddRange(["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25"]);
 
         IConfiguration ustawieniaJSON = new ConfigurationBuilder().AddJsonFile("Ustawienia.json").AddEnvironmentVariables().Build();
@@ -316,6 +316,39 @@ public partial class OknoGlowne : Form
                     case 11:
                         this.wykonajZadanie = this._Zadanie == 0 ? new Zadania._2025.D11Z01(true) : new Zadania._2025.D11Z02(true);
                         break;
+                    case 13:
+                    case 14:
+                    case 15:
+                    case 16:
+                    case 17:
+                    case 18:
+                    case 19:
+                    case 20:
+                    case 21:
+                    case 22:
+                    case 23:
+                    case 24:
+                    case 25:
+                        throw new NotImplementedException();
+                }
+                break;
+            case 2026:
+                switch(this._Dzien)
+                {
+                    case 1:
+                        this.wykonajZadanie = this._Zadanie == 0 ? new Zadania._2026.D01Z01(true) : new Zadania._2026.D01Z02(true);
+                        break;
+                    case 2:
+                    case 3:
+                    case 4:
+                    case 5:
+                    case 6:
+                    case 7:
+                    case 8:
+                    case 9:
+                    case 10:
+                    case 11:
+                    case 12:
                     case 13:
                     case 14:
                     case 15:
@@ -669,6 +702,39 @@ public partial class OknoGlowne : Form
                     case 11:
                         this.wykonajZadanie = this._Zadanie == 0 ? new Zadania._2025.D11Z01() : new Zadania._2025.D11Z02();
                         break;
+                    case 13:
+                    case 14:
+                    case 15:
+                    case 16:
+                    case 17:
+                    case 18:
+                    case 19:
+                    case 20:
+                    case 21:
+                    case 22:
+                    case 23:
+                    case 24:
+                    case 25:
+                        throw new NotImplementedException();
+                }
+                break;
+            case 2026:
+                switch(this._Dzien)
+                {
+                    case 1:
+                        this.wykonajZadanie = this._Zadanie == 0 ? new Zadania._2026.D01Z01() : new Zadania._2026.D01Z02();
+                        break;
+                    case 2:
+                    case 3:
+                    case 4:
+                    case 5:
+                    case 6:
+                    case 7:
+                    case 8:
+                    case 9:
+                    case 10:
+                    case 11:
+                    case 12:
                     case 13:
                     case 14:
                     case 15:
