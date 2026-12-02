@@ -339,6 +339,8 @@ public partial class OknoGlowne : Form
                         this.wykonajZadanie = this._Zadanie == 0 ? new Zadania._2026.D01Z01(true) : new Zadania._2026.D01Z02(true);
                         break;
                     case 2:
+                        this.wykonajZadanie = this._Zadanie == 0 ? new Zadania._2026.D02Z01(true) : new Zadania._2026.D02Z02(true);
+                        break;
                     case 3:
                     case 4:
                     case 5:
@@ -725,6 +727,8 @@ public partial class OknoGlowne : Form
                         this.wykonajZadanie = this._Zadanie == 0 ? new Zadania._2026.D01Z01() : new Zadania._2026.D01Z02();
                         break;
                     case 2:
+                        this.wykonajZadanie = this._Zadanie == 0 ? new Zadania._2026.D02Z01() : new Zadania._2026.D02Z02();
+                        break;
                     case 3:
                     case 4:
                     case 5:
