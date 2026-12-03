@@ -6,7 +6,7 @@ My solutions for the quests
 |---|---|---|---|---|---|---|
 |Day	 1	| X / X | X / X | X / X | X / X | X / X | X / X |
 |Day	 2	| X / X | X / X | X / X | X / X | X / X | X / X |
-|Day	 3	| X / X | X / X | X / X | X / X | X / X | --- |
+|Day	 3	| X / X | X / X | X / X | X / X | X / X | X / X |
 |Day	 4	| X / X | X / X | X / X | X / X | X / X | --- |
 |Day	 5	| X / X | X / X | X / X | X / X | X / X | --- |
 |Day	 6	| X / X | X / X | X / X | X / - | X / X | --- |
@@ -29,5 +29,5 @@ My solutions for the quests
 |Day	23	| X / X | X / X | - / - | X / X | --- | --- |
 |Day	24	| - / - | X / X | - / - | X / - | --- | --- |
 |Day	25	| X / - | X / - | - / - | X / - | --- | --- |
-| Sum	| 23 / 22 | 24 / 23 | 14 / 11 | 21 / 14 | 11 / 9 | 2 / 2 |
-| Result	| 45 | 47 | 25 | 35 | 20 | 4 |
+| Sum	| 23 / 22 | 24 / 23 | 14 / 11 | 21 / 14 | 11 / 9 | 3 / 3 |
+| Result	| 45 | 47 | 25 | 35 | 20 | 6 |
