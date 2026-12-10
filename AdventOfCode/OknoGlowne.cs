@@ -355,6 +355,8 @@ public partial class OknoGlowne : Form
                         break;
                     case 9:
                     case 10:
+                        this.wykonajZadanie = this._Zadanie == 0 ? new Zadania._2026.D10Z01(true) : throw new NotImplementedException();
+                        break;
                     case 11:
                     case 12:
                     case 13:
@@ -749,6 +751,8 @@ public partial class OknoGlowne : Form
                         break;
                     case 9:
                     case 10:
+                        this.wykonajZadanie = this._Zadanie == 0 ? new Zadania._2026.D10Z01() : throw new NotImplementedException();
+                        break;
                     case 11:
                     case 12:
                     case 13:
