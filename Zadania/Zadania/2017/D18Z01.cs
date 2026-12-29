@@ -12,7 +12,7 @@ public partial class D18Z01 : IZadanie
 
     public D18Z01(bool daneTestowe = false)
     {
-        StreamReader sr = new StreamReader(new FileStream(daneTestowe ? ".\\bin\\Debug\\net11.0-windows\\Dane\\2017\\18\\proba.txt" : ".\\bin\\Debug\\net11.0-windows\\Dane\\2017\\18\\dane.txt", FileMode.Open, FileAccess.Read));
+        StreamReader sr = new StreamReader(new FileStream(daneTestowe ? ".\\Dane\\2017\\18\\proba.txt" : ".\\Dane\\2017\\18\\dane.txt", FileMode.Open, FileAccess.Read));
 
         this._Tablet = new Tablet(sr.ReadToEnd());
 

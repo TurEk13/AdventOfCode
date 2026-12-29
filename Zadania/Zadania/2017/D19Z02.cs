@@ -25,7 +25,7 @@ public class D19Z02 : IZadanie
     {
         this._Wynik = [];
         this._IleKrokow = 0;
-        StreamReader sr = new StreamReader(new FileStream(daneTestowe ? ".\\bin\\Debug\\net11.0-windows\\Dane\\2017\\19\\proba.txt" : ".\\bin\\Debug\\net11.0-windows\\Dane\\2017\\19\\dane.txt", FileMode.Open, FileAccess.Read));
+        StreamReader sr = new StreamReader(new FileStream(daneTestowe ? ".\\Dane\\2017\\19\\proba.txt" : ".\\Dane\\2017\\19\\dane.txt", FileMode.Open, FileAccess.Read));
 
         this._Mapa = [.. sr.ReadToEnd().Split("\r\n").Select(m => m.ToCharArray())];
 

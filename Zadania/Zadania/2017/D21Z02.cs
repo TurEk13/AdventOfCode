@@ -18,7 +18,7 @@ public class D21Z02 : IZadanie
         string[] tmp = new string[2];
         this._ObecnaWersja = [.. ".#./..#/###".Split('/')];
 
-        StreamReader sr = new StreamReader(new FileStream(daneTestowe ? ".\\bin\\Debug\\net11.0-windows\\Dane\\2017\\21\\proba.txt" : ".\\bin\\Debug\\net11.0-windows\\Dane\\2017\\21\\dane.txt", FileMode.Open, FileAccess.Read));
+        StreamReader sr = new StreamReader(new FileStream(daneTestowe ? ".\\Dane\\2017\\21\\proba.txt" : ".\\Dane\\2017\\21\\dane.txt", FileMode.Open, FileAccess.Read));
 
         this._ListaZmian = [.. sr.ReadToEnd().Split("\r\n").Select(lz =>
         {
